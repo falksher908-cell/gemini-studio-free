@@ -1,0 +1,6 @@
+{
+  "name": "Daytripper Weekend Concierge",
+  "description": "A conversational local weekend concierge using real-time Google Maps data to recommend restaurants, parks, and activities tailored to your neighborhood, group size, and budget.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
